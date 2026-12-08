@@ -1,20 +1,33 @@
-body {
-  font-family: 'Times New Roman', sans-serif;
-  background-color: #f4f4f9;
-  color: #333333;
-  margin: 20px;
-}
-
 .my-work {
-
-  
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 .work-card {
-  background-color: #E6E6EB;
-  width: 50%;
-  border: 15px black;
-  padding: 25px;
-  margin: 10px;
-  
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+}
+
+.art-card {
+  background-color: #f2efff;
+}
+
+.music-card {
+  background-color: #edf7f1;
+}
+
+.graphs-card {
+  background-color: #fff4e8;
+}
+
+.work-card iframe {
+  max-width: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+.work-card img {
+  max-width: 100%;
+  height: auto;
 }
