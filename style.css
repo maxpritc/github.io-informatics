@@ -6,9 +6,15 @@ body {
 }
 
 .my-work {
+
   
 }
 
 .work-card {
+  background-color: #E6E6EB;
+  width: 50%;
+  border: 15px black;
+  padding: 25px;
+  margin: 10px;
   
 }
