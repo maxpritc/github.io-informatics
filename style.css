@@ -1,5 +1,8 @@
 body {
-  
+  font-family: 'Times New Roman', sans-serif;
+  background-color: #f4f4f9;
+  color: #333333;
+  margin: 20px;
 }
 
 .my-work {
